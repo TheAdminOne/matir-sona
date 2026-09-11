@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Place an Order — Handmade Clay Jewellery | Matir Sona, West Bengal</title>
+  <meta name="description" content="Order handmade clay jewellery — fill in your details, confirm on WhatsApp or Instagram, and get it delivered across India. Durga Puja, Kali Puja, Saraswati Puja collections." />
+  <link rel="canonical" href="https://thefriendofficial.github.io/matir-sona/order.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Place an Order | Matir Sona" />
+  <meta property="og:description" content="Order handmade clay jewellery for Durga Puja, Kali Puja and Saraswati Puja. Confirm on WhatsApp or Instagram." />
+  <meta property="og:image" content="https://images.pexels.com/photos/28928621/pexels-photo-28928621.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+  <meta property="og:url" content="https://thefriendofficial.github.io/matir-sona/order.html" />
+  <meta name="theme-color" content="#B4502E" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23B4502E'/%3E%3Ctext x='50' y='66' font-size='48' text-anchor='middle' fill='%23E7C878' font-family='Arial'%3E%F0%9F%8C%BA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.pexels.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Nunito+Sans:wght@400;600;700;800&family=Noto+Serif+Bengali:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Matir Sona home">
+        <span class="logo-mark" aria-hidden="true">🪔</span>
+        <span>Matir Sona<small class="bangla">মাটির সোনা · Handmade Clay Jewellery</small></span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">Our Story</a>
+        <a href="faq.html">FAQ</a>
+        <a href="order.html" class="active btn btn-primary btn-sm nav-cta">Order Now</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow bangla">অর্ডার করুন</span>
+        <h1>Place Your Order</h1>
+        <p>Fill in a few details below. On submit, your order summary opens in WhatsApp or Instagram — just press send and we take it from there.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container order-layout">
+        <form id="orderForm" class="order-form" novalidate>
+          <h2 style="margin-bottom: 18px;">Order details</h2>
+
+          <div class="form-grid">
+            <div class="field full">
+              <label for="selProd">Choose your jewellery *</label>
+              <select id="selProd" name="product" required>
+                <option value="">— Select a piece —</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="qty">Quantity *</label>
+              <input type="number" id="qty" name="qty" value="1" min="1" required />
+            </div>
+
+            <div class="field">
+              <label for="name">Full name *</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Priya Sen" required />
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone number *</label>
+              <input type="tel" id="phone" name="phone" inputmode="numeric" pattern="[0-9+ ]{10,14}" placeholder="10-digit mobile number" required />
+              <span class="hint">WhatsApp / SMS number for confirmation</span>
+            </div>
+
+            <div class="field full">
+              <label for="address">Delivery address *</label>
+              <textarea id="address" name="address" rows="3" placeholder="House no., street, landmark" required></textarea>
+            </div>
+
+            <div class="field">
+              <label for="city">City / Town *</label>
+              <input type="text" id="city" name="city" required />
+            </div>
+
+            <div class="field">
+              <label for="pincode">Pincode *</label>
+              <input type="text" id="pincode" name="pincode" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required />
+            </div>
+
+            <div class="field full">
+              <label for="notes">Notes (optional)</label>
+              <textarea id="notes" name="notes" rows="2" placeholder="Colour preference, saree shade, gift wrap, custom sizing…"></textarea>
+            </div>
+
+            <div class="field full">
+              <label>How should we confirm your order? *</label>
+              <div class="radio-row">
+                <label class="radio-card">
+                  <input type="radio" name="contact" value="WhatsApp" checked />
+                  <span><strong>WhatsApp</strong><br /><small>Fastest reply</small></span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="contact" value="Instagram" />
+                  <span><strong>Instagram DM</strong><br /><small>Message us there</small></span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field full">
+              <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Generate &amp; send my order</button>
+              <span class="hint">You'll review the message before sending — nothing is sent without your confirmation.</span>
+            </div>
+          </div>
+        </form>
+
+        <aside class="summary-card">
+          <h3>Order summary</h3>
+          <div class="prod-line">
+            <img id="sumImg" src="https://images.pexels.com/photos/30274119/pexels-photo-30274119.jpeg?auto=compress&cs=tinysrgb&w=200" alt="" />
+            <div>
+              <strong id="sumName">Select a piece</strong><br />
+              <span style="color: var(--ink-soft); font-size: 0.9rem;" id="sumPrice">—</span>
+            </div>
+          </div>
+          <div class="total">
+            <span>Estimated total</span>
+            <b id="sumTotal">—</b>
+          </div>
+          <p style="font-size: 0.82rem; color: var(--ink-soft); margin-top: 12px;">
+            Price includes the piece only. Shipping is
+            <strong>FREE above ₹999</strong>, else ₹59 flat across India.
+            Handmade fresh after confirmation, dispatched in <strong>3–5 working days</strong>.
+          </p>
+          <div class="social-row" style="margin-top: 14px;">
+            <a href="https://wa.me/919999999999" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
+          </div>
+          <p style="font-size: 0.8rem; color: var(--ink-soft); margin-top: 10px;">Prefer to talk first? DM us 💬 — we reply fast.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">
+            <span class="logo-mark" aria-hidden="true">🪔</span>
+            <span>Matir Sona<small class="bangla">মাটির সোনা</small></span>
+          </a>
+          <p>Handmade clay jewellery born in West Bengal — crafted with love for Durga Puja, Kali Puja, Saraswati Puja and every Bengali celebration.</p>
+          <div class="social-row">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
+            <a href="https://wa.me/919999999999" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">👍</a>
+          </div>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop all jewellery</a>
+          <a href="about.html">Our story</a>
+          <a href="contact.html">Contact us</a>
+        </div>
+        <div>
+          <h4>Collections</h4>
+          <a href="shop.html#durga">Durga Puja collection</a>
+          <a href="shop.html#kali">Kali Puja collection</a>
+          <a href="shop.html#saraswati">Saraswati Puja collection</a>
+          <a href="shop.html#bengali">Bengali festive collection</a>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <a href="order.html">Place an order</a>
+          <a href="faq.html">FAQ</a>
+          <a href="policies.html">Shipping &amp; care</a>
+          <a href="policies.html#returns">Returns &amp; refunds</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Matir Sona · <span class="bangla">মাটির সোনা</span> · Handmade with love in West Bengal, India 🇮🇳</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-bg" id="orderModal">
+    <div class="modal modal-wrap">
+      <button class="close" id="modalClose" aria-label="Close">×</button>
+      <h3>Almost done! 🎉</h3>
+      <p style="color: var(--ink-soft); font-size: 0.95rem; margin-top: 6px;">Here's your order message. Send it to us on WhatsApp or Instagram and we'll confirm availability &amp; payment.</p>
+      <div class="msg-box" id="modalMsg"></div>
+      <div class="btn-row">
+        <button class="btn btn-whatsapp btn-sm" id="btnOpenWa">Send on WhatsApp</button>
+        <button class="btn btn-instagram btn-sm" id="btnOpenIg">Send on Instagram</button>
+        <button class="btn btn-outline btn-sm" id="btnCopy">Copy message</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* -------- product data for the order form -------- */
+    window.PRODUCTS = [
+      { id: "durga-puja-face-necklace-set",        name: "Durga Puja Face Necklace Set",        price: 499, img: "https://images.pexels.com/photos/30274119/pexels-photo-30274119.jpeg?auto=compress&cs=tinysrgb&w=200" },
+      { id: "clay-durga-lotus-necklace-set",       name: "Durga Lotus Necklace Set",            price: 479, img: "https://images.pexels.com/photos/33893484/pexels-photo-33893484.jpeg?auto=compress&cs=tinysrgb&w=200" },
+      { id: "durga-flower-bird-necklace-set",      name: "Flower & Bird Necklace Set",          price: 549, img: "https://images.pexels.com/photos/34214380/pexels-photo-34214380.jpeg?auto=compress&cs=tinysrgb&w=200" },
+      { id: "festive-clay-jhumka-and-nath-set",    name: "Festive Jhumka & Nath Set",           price: 329, img: "https://images.pexels.com/photos/28928621/pexels-photo-28928621.jpeg?auto=compress&cs=tinysrgb&w=200" },
+      { id: "kali-ma-choker-set",                  name: "Kali Ma Clay Choker Set",             price: 399, img: "https://images.pexels.com/photos/29403686/pexels-photo-29403686.jpeg?auto=compress&cs=tinysrgb&w=200" },
+      { id: "hibiscus-kali-pendant-earrings",      name: "Hibiscus Kali Pendant & Earrings",    price: 349, img: "https://images.pexels.com/photos/34214380/pexels-photo-34214380.jpeg?auto=compress&cs=tinysrgb&w=200" },
+      { id: "saraswati-lotus-earrings",            name: "Saraswati Lotus Earrings",            price: 249, img: "https://images.pexels.com/photos/28928621/pexels-photo-28928621.jpeg?auto=compress&cs=tinysrgb&w=200" },
+      { id: "saraswati-veena-stud-set",            name: "Saraswati Veena Stud Set",            price: 279, img: "https://images.pexels.com/photos/9358366/pexels-photo-9358366.jpeg?auto=compress&cs=tinysrgb&w=200" },
+      { id: "bengali-shakha-pola-bangle-set",      name: "Shakha-Pola Clay Bangle Set",         price: 299, img: "https://images.pexels.com/photos/16632767/pexels-photo-16632767.jpeg?auto=compress&cs=tinysrgb&w=200" },
+      { id: "bengali-goddess-clay-payel",          name: "Goddess Clay Payel (Anklet)",         price: 189, img: "https://images.pexels.com/photos/37309641/pexels-photo-37309641.jpeg?auto=compress&cs=tinysrgb&w=200" }
+    ];
+  </script>
+  <script src="js/main.js"></script>
+  <script>
+    /* -------- populate the product dropdown + preselect from URL -------- */
+    (function () {
+      const sel = document.getElementById("selProd");
+      window.PRODUCTS.forEach((p) => {
+        const opt = document.createElement("option");
+        opt.value = JSON.stringify({ name: p.name, price: p.price, img: p.img });
+        opt.textContent = p.name + " — ₹" + p.price;
+        sel.appendChild(opt);
+      });
+      const params = new URLSearchParams(window.location.search);
+      const wanted = params.get("p");
+      if (wanted) {
+        const found = window.PRODUCTS.find((p) => p.id === wanted);
+        if (found) {
+          sel.value = JSON.stringify({ name: found.name, price: found.price, img: found.img });
+          sel.dispatchEvent(new Event("change"));
+        } else {
+          sel.value = "";
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
