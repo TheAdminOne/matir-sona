@@ -2,7 +2,7 @@
 
 Handmade clay jewellery for Durga Puja, Kali Puja, Saraswati Puja & Bengali festivals — crafted with love in West Bengal.
 
-**Live site:** https://thefriendofficial.github.io/matir-sona/
+**Live site:** https://theadminone.github.io/matir-sona/
 
 ## Pages
 - Home (`index.html`)

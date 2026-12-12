@@ -1,6 +1,6 @@
 # Matir Sona (মাটির সোনা) — Live Website + SEO Launch & Maintenance Guide
 
-**Live URL:** https://thefriendofficial.github.io/matir-sona/
+**Live URL:** https://theadminone.github.io/matir-sona/
 **Repo:** https://github.com/TheFriendOfficial/matir-sona
 
 ---
@@ -43,14 +43,14 @@ Then commit & push — the live site updates automatically (GitHub Pages rebuild
 ## 3) SEO — the 7-day ranking launch checklist
 
 ### Day 1 — Get indexed
-1. Go to **Google Search Console** → Add property → URL prefix → `https://thefriendofficial.github.io/matir-sona/`
+1. Go to **Google Search Console** → Add property → URL prefix → `https://theadminone.github.io/matir-sona/`
 2. Verify (DNS or HTML file method — there's no guide necessary, Search Console walks you through it)
-3. Submit **sitemap.xml**: `https://thefriendofficial.github.io/matir-sona/sitemap.xml`
+3. Submit **sitemap.xml**: `https://theadminone.github.io/matir-sona/sitemap.xml`
 4. Use **URL Inspection** to request indexing for: `/`, `/shop.html`, `/order.html`, and each product page
 5. Repeat with **Bing Webmaster Tools**
 
 ### Day 2 — Local + Business presence
-- Create a **Google Business Profile** ("Matir Sona") → category: Jewelry Store / Handicrafts. Add your West Bengal city, phone, WhatsApp, and link to `https://thefriendofficial.github.io/matir-sona/`
+- Create a **Google Business Profile** ("Matir Sona") → category: Jewelry Store / Handicrafts. Add your West Bengal city, phone, WhatsApp, and link to `https://theadminone.github.io/matir-sona/`
 - Update your Instagram profile: add the website link in bio ✓ (important: Instagram now shows links in posts too)
 
 ### Day 3 — Structured data check

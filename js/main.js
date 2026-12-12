@@ -7,7 +7,7 @@ const BRAND_NAME = "Matir Sona (মাটির সোনা)";
 const OWNER_WHATSAPP = "919999999999";      // country code + number, digits only
 const INSTAGRAM_HANDLE = "matirsona.clay";  // your Instagram username
 const INSTAGRAM_URL = "https://www.instagram.com/" + INSTAGRAM_HANDLE + "/";
-const BASE_URL = "https://thefriendofficial.github.io/matir-sona";
+const BASE_URL = "https://theadminone.github.io/matir-sona";
 /* ----------------------------------------------------------------- */
 
 /* -------- sticky header -------- */

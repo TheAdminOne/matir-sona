@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://thefriendofficial.github.io/matir-sona/sitemap.xml
+Sitemap: https://theadminone.github.io/matir-sona/sitemap.xml
